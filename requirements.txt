@@ -1,0 +1,11 @@
+# python -m pip install -r requirements.txt
+ollama
+requests
+langchain
+langchain_chroma
+langchain_ollama
+langchain_classic
+langchain_core
+langchain_community
+streamlit
+pypdf
